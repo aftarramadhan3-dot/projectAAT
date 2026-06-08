@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:55px;
+}
+
+.menu{
+    display:flex;
+    gap:50px;
+    list-style:none;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#222;
+    font-size:20px;
+}
+
+.active{
+    color:#4aa3f0 !important;
+    border-bottom:3px solid #4aa3f0;
+    padding-bottom:8px;
+}
+
+.login-btn{
+    background:#4aa3f0;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* HEADER */
+
+.header-materi{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+}
+
+.header-materi h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.header-materi p{
+    color:#555;
+    line-height:30px;
+}
+
+.search-box{
+    display:flex;
+    border:3px solid black;
+    border-radius:30px;
+    overflow:hidden;
+    background:white;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    padding:15px;
+    width:250px;
+}
+
+.search-box button{
+    border:none;
+    background:white;
+    width:60px;
+}
+
+/* CONTENT */
+
+.container{
+    display:flex;
+    gap:30px;
+    padding:0 50px 50px;
+}
+
+.filter{
+    width:250px;
+    background:white;
+    border:1px solid #ccc;
+    border-radius:20px;
+    padding:25px;
+}
+
+.filter h2{
+    margin-bottom:25px;
+}
+
+.filter-group{
+    margin-bottom:25px;
+}
+
+.filter-group label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.filter select{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:2px solid black;
+}
+
+.reset-btn{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:10px;
+    border:1px solid #666;
+}
+
+.apply-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    border-radius:10px;
+}
+
+/* TABLE */
+
+.table-container{
+    flex:1;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#f8f8f8;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+.download{
+    background:#34a9ff;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+}

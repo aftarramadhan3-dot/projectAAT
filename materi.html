@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semua Materi - SMK Cibitung 1</title>
+
+    <link rel="stylesheet" href="materi.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="smkcibitung1.png" alt="Logo">
+            <h2>SMK CIBITUNG 1</h2>
+        </div>
+
+        <ul class="menu">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="#" class="active">Materi</a></li>
+            <li><a href="upload.html">Upload</a></li>
+        </ul>
+
+        <button class="login-btn">
+            <i class="fa-solid fa-user"></i>
+            LOG IN
+        </button>
+    </nav>
+
+    <!-- Header -->
+    <section class="header-materi">
+
+        <div>
+            <h1>Semua Materi</h1>
+
+            <p>
+                Cari dan temukan materi pembelajaran
+                yang diupload oleh siswa dan guru
+                SMK Cibitung 1.
+            </p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Cari materi...">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Content -->
+    <section class="container">
+
+        <!-- Filter -->
+        <div class="filter">
+
+            <h2>FILTER</h2>
+
+            <div class="filter-group">
+                <label>Jurusan</label>
+
+                <select>
+                    <option>Semua Jurusan</option>
+                    <option>AKL</option>
+                    <option>PPLG</option>
+                    <option>TMI</option>
+                    <option>MPLB</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Jenis Materi</label>
+
+                <select>
+                    <option>Semua Jenis</option>
+                    <option>PDF</option>
+                    <option>DOCX</option>
+                    <option>PPT</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Urutan</label>
+
+                <select>
+                    <option>Terbaru</option>
+                    <option>Terlama</option>
+                </select>
+            </div>
+
+            <button class="reset-btn">
+                Reset
+            </button>
+
+            <button class="apply-btn">
+                Terapkan Filter
+            </button>
+
+        </div>
+
+        <!-- Table -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>JUDUL MATERI</th>
+                        <th>JURUSAN</th>
+                        <th>DIUPLOAD OLEH</th>
+                        <th>TANGGAL</th>
+                        <th>UKURAN</th>
+                        <th>AKSI</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>
+                            <b>Jurnal Umum Perusahaan Jasa</b><br>
+                            Materi pencatatan jurnal umum.
+                        </td>
+
+                        <td>AKL</td>
+                        <td>Rina Apriliani</td>
+                        <td>20 Mei 2025</td>
+                        <td>1.24 MB</td>
+
+                        <td>
+                            <button class="download">
+                                DOWNLOAD
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <b>CRUD Laravel Untuk Pemula</b><br>
+                            Dasar CRUD menggunakan Laravel.
+                        </td>
+
+                        <td>PPLG</td>
+                        <td>Dika Pratama</td>
+                        <td>11 Nov 2025</td>
+                        <td>2.15 MB</td>
+
+                        <td>
+                            <button class="download">
+                                DOWNLOAD
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <b>Sistem Rem Pada Kendaraan</b><br>
+                            Sistem rem dan komponen kendaraan.
+                        </td>
+
+                        <td>TMI</td>
+                        <td>Andi Setiawan</td>
+                        <td>12 Des 2025</td>
+                        <td>3.45 MB</td>
+
+                        <td>
+                            <button class="download">
+                                DOWNLOAD
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <b>Surat Dinas dan Surat Internal</b><br>
+                            Jenis surat dinas dan internal.
+                        </td>
+
+                        <td>MPLB</td>
+                        <td>Siti Nurhalizah</td>
+                        <td>13 Jan 2025</td>
+                        <td>2.13 MB</td>
+
+                        <td>
+                            <button class="download">
+                                DOWNLOAD
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Materi</title>
+
+    <link rel="stylesheet" href="upload.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="smkcibitung1.png" alt="Logo">
+            <h2>SMK CIBITUNG 1</h2>
+        </div>
+
+        <ul class="menu">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="materi.html">Materi</a></li>
+            <li><a href="#" class="active">Upload</a></li>
+        </ul>
+
+        <div class="guru-badge">
+            <i class="fa-solid fa-user"></i>
+            Guru
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="header">
+        <h1>UPLOAD MATERI</h1>
+        <p>Fitur Upload hanya dapat diakses oleh guru.</p>
+    </section>
+
+    <!-- Content -->
+    <section class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="guru-icon">
+                <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+
+            <h2>Akses Guru</h2>
+
+            <p>
+                Fitur Upload hanya dapat digunakan
+                oleh akun dengan role guru.
+            </p>
+
+            <hr>
+
+            <h3>Syarat Upload</h3>
+
+            <ul>
+                <li>✔ Materi sesuai pembelajaran</li>
+                <li>✔ Tidak mengandung unsur SARA</li>
+                <li>✔ Format file didukung</li>
+                <li>✔ Maksimal ukuran 20MB</li>
+            </ul>
+
+        </div>
+
+        <!-- Form Upload -->
+        <div class="upload-card">
+
+            <h3>Form Upload Materi</h3>
+
+            <form>
+
+                <label>Judul Materi</label>
+                <input type="text" placeholder="Masukkan judul materi">
+
+                <label>Jurusan</label>
+                <select>
+                    <option>Pilih jurusan</option>
+                    <option>AKL</option>
+                    <option>PPLG</option>
+                    <option>TMI</option>
+                    <option>MPLB</option>
+                </select>
+
+                <label>Kategori / Jenis Materi</label>
+                <select>
+                    <option>Pilih jenis materi</option>
+                    <option>PDF</option>
+                    <option>PPT</option>
+                    <option>DOCX</option>
+                    <option>ZIP</option>
+                </select>
+
+                <label>Deskripsi (opsional)</label>
+                <textarea placeholder="Tuliskan deskripsi singkat tentang materi ini..."></textarea>
+
+                <label>File Materi</label>
+
+                <div class="upload-box">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    <p>
+                        <strong>Klik untuk memilih file</strong>
+                        atau drag & drop di sini
+                    </p>
+
+                    <small>
+                        Format: PDF, DOCX, PPTX, ZIP <br>
+                        Maksimal 20MB
+                    </small>
+
+                    <input type="file">
+                </div>
+
+                <div class="button-group">
+                    <button type="reset" class="btn-cancel">
+                        Batal
+                    </button>
+
+                    <button type="submit" class="btn-upload">
+                        <i class="fa-solid fa-upload"></i>
+                        Upload Materi
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
